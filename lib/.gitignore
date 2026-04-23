@@ -1,0 +1,18 @@
+# Временные файлы Flutter и Dart
+.dart_tool/
+.pub/
+.pub-cache/
+build/
+*.lock
+
+# Файлы для конкретной операционной системы (если кто-то откроет проект на Mac, они не понадобятся)
+.DS_Store
+Thumbs.db
+
+# Настройки VS Code (по желанию, можно раскомментировать, если не хотите делиться настройками)
+# .vscode/
+
+# Файлы, сгенерированные для iOS и Android
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/android/local.properties
